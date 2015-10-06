@@ -13,12 +13,14 @@ Open discussion about this document [here](https://github.com/SpaceAppsXploratio
 * Based on Chronos' datastore (25K nodes with approximately 5 properties each, with an average of 1 outgoing property; major entities and their properties are taken from popular repositories).
 
 #### A simple graph:
+Example of directed graph
+
 ![In computer science, a graph is an abstract data type that is meant to implement the undirected graph and directed graph concepts from mathematics.](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Directed.svg/188px-Directed.svg.png)
 
 #### Vocabulary:
 We establish a vocabulary for the purpose of the design of this game, and as a standard to talk among designers and developers involved:
 * A *graph* is [a popular data-structure](https://en.wikipedia.org/wiki/Graph_%28abstract_data_type%29) used in computer science, here is used to describe semantic relations between language entities. These entities with their connections are stored in Chronos' datastore.
-* Each *node* of the graph can be a article, a keyword (aka concept) or an entity (in general we can refer to all these different kinds as entities).  
+* Each *node* of the graph can be an article, a keyword (aka concept) or an entity (in general we can refer to all these different kinds as entities).  
 * Each *edge* of the graph is a property of a node, pointing to another internal node or to an external resources (nodes in other datasets). A property is semantically a "predicate", something that says something about the "being" of the entities that connects. The starting entity is the "subject", the ending entity is the "object".
 * A "inner property" is a property that describes the node itself (i.e. this article entity's title is SomeTitle)
 * An "outgoing property" is more similar to an edge, because it connects a node to its neighbours (i.e. this article entity is related to this keyword entity) 
@@ -72,6 +74,7 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 * [Gravitational assist] to read more about a given entity, the spacecraft has to orbit the entity. The spacecraft can leave the gravitational field only de-orbiting with a gravitational assist at the right moment of the orbit (each outgoing property has a different de-orbiting path), traveling to the next entity.
 * [Orbiting model] a simple model that gives in real-time the simulated attitude and velocity of the spacecraft orbiting the entity
 
-Inspirational works:
+#### Inspirational works:
 * [Mirror Moon EP by SantaRagione](http://www.mirrormoongame.com/)
 * [A JS RPG game about coding: CodeCombat](https://codecombat.com/)
+* [Angry Birds Space](https://www.youtube.com/watch?v=WKgGphfZXqA)
