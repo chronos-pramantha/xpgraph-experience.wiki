@@ -6,6 +6,8 @@ _Note: this is just a draft of proposal, and anything new can be suggested insid
 
 __An interactive exploration experience based on space-related news, articles and scientific concepts__
 
+Open discussion about this document [here](https://github.com/SpaceAppsXploration/xpgraph-experience/issues/1)
+
 #### Objective:
 * Leverage semantic data represented in a graph structure to let people explore information
 * Based on Chronos' datastore (25K nodes with approximately 5 properties each, with an average of 1 outgoing property; major entities and their properties are taken from popular repositories).
