@@ -72,3 +72,6 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 * [Gravitational assist] to read more about a given entity, the spacecraft has to orbit the entity. The spacecraft can leave the gravitational field only de-orbiting with a gravitational assist at the right moment of the orbit (each outgoing property has a different de-orbiting path), traveling to the next entity.
 * [Orbiting model] a simple model that gives in real-time the simulated attitude and velocity of the spacecraft orbiting the entity
 
+Inspirational works:
+* [Mirror Moon EP by SantaRagione](http://www.mirrormoongame.com/)
+* [A JS RPG game about coding: CodeCombat](https://codecombat.com/)
