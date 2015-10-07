@@ -89,5 +89,14 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 
 #### JS Library for physics
 * [P5js has some nice physics implementation: force in liquid example](http://p5js.org/examples/examples/Simulate_Forces.php)
+Newton's 2nd law in P5:
+```
+// Newton's 2nd law: F = M * A
+// or A = F / M
+Mover.prototype.applyForce = function(force) {
+  var f = p5.Vector.div(force,this.mass);
+  this.acceleration.add(f);
+};
+```
 * [Physics JS](http://wellcaffeinated.net/PhysicsJS/)
 * [Box2D](http://box2d-js.sourceforge.net/index2.html)
