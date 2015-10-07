@@ -33,7 +33,12 @@ The app will give different ways to explore the data:
 
 ## Scenario .1: Explore by-nose
 ### Entrypoint:
-The graph-data-structure from the datastore is a __(SVG-based) map in the browser window__. The user is in a starting state on a given node of the graph (choosed by the user or given). The map displays only the actual node, edges pointing out or pointing in that given node, neighbours nodes, edges of neighbouring nodes. Best example for this is a [force-directed graph](http://bl.ocks.org/mbostock/4062045).
+The graph-data-structure from the datastore is a __(SVG-based) map in the browser window__. The user is in a starting state on a given node of the graph (choosed by the user or given). The map displays:
+* the actual node, 
+* edges pointing out or pointing in this given node, 
+* neighbours nodes, 
+* edges of neighbouring nodes. 
+Best example of visualization for a partial graph is a [force-directed graph](http://bl.ocks.org/mbostock/4062045).
 
 User can "walk" or "travel" this map, exploring knowledge "by-nose", node-by-node, surfing edge-by-edge.
 
