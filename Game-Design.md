@@ -58,8 +58,8 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 #### Graphics:
 * the user state and traveling on the map is held by a geometrical shape representing his/her spacecraft. A spacecraft is her/his placeholder on the map.
 * the nodes and properties are represented by their own geometrical representations, accordingly to artists' design. A edge can be a arrow, or a celestial body can be a circle or a square, the spacecraft can be a triangle, just to give a basic idea. 
-* Use of "hyperstars" as in Francesco's concept
-* Use of graphic design as in Pablo's concept
+* Use of "hyperstars" as in Francesco's concept (see project's Drive)
+* Use of graphic design as in Pablo's concept (see project's Drive)
 
 #### Movement of the player:
 * the user decide to move on the map, at each node he/she can read/retrieve the information related to that entity, read its properties and know where its properties lead to. The user can decide to follow any property, or visit an external link (a webpage to read a full article or a Wikipedia page).
