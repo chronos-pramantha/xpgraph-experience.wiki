@@ -62,7 +62,7 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 * Use of graphic design as in Pablo's concept (see project's Drive)
 
 #### Movement of the player:
-* the user decide to move on the map, at each node he/she can read/retrieve the information related to that entity, read its properties and know where its properties lead to. The user can decide to follow any property, or visit an external link (a webpage to read a full article or a Wikipedia page).
+* the user decide to move on the map, at each node he/she can read/retrieve the information related to that entity, read its properties and know where its properties lead to. The user can decide to follow any property, or visit an external link (a webpage to read a full article or a Wikipedia page or a status update).
 
 
 ## Road Map
