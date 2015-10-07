@@ -44,14 +44,14 @@ User can "walk" or "travel" this map, exploring knowledge "by-nose", node-by-nod
 
 The rest of the map is hidden, only when the user decide to move on a neighbour node, new nodes are displayed and the ones left behind hidden (technical note: basically because we need to free client's memory, only a prototype can tell us about memory management).
 
-The whole experience is based on objects, graphics, sounds, concepts, atmosphere related to __space missions__. Basic concepts: spacecraft, star system, planets, void space traveling, celestial bodies, space exploration, space flight.
+The whole experience is based on objects, graphics, sounds, concepts, atmosphere related to __space missions__. Basic concepts: spacecraft, star system, planets, void space traveling, celestial bodies, space exploration, spaceflight.
 
 ### User Experience
 As a general idea of the version 1.0 of this game, I would it to be quite similar to table-top or paper&pencil or text-based learning game. The user moves his/her placeholder, enjoying the map. 
 
 #### Nodes and Properties:
 In the gamified experience every node and property is represented as part of a __simulated semantic universe__, a universe in which proximity of matter is not defined by only physical laws but by semantic correlation:  
-* Each cluster of connected nodes (concepts, articles, entities) is a star system. Each properties describing the node itself is a celestial body in the star system (note: mapping properties > celestial bodies to come), there can be different bodies, from planets to asteroids.
+* Each cluster of connected nodes (concepts, articles, entities) is a star system. Each node/property (details of implementation to be defined) describing the node itself is a celestial body in the star system (note: mapping properties > celestial bodies to come), there can be different bodies, from planets to asteroids.
 Example of a node: an article has a title, an abstract, a publishing date (inner properties) but also one or more or none related concept/s (pointing properties) referencing another node. 
 * Each properties pointing to another node (outgoing properties) is a "space tunnel" or a "worm-hole" (note: mapping properties > space tunnels to come) depending on the best definition we find to scientifically explain this "gates" to other semantic-star-systems.
 
