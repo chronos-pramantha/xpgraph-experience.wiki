@@ -81,6 +81,7 @@ Example of a node: an article has a title, an abstract, a publishing date (inner
 * [Orbiting model] a simple model that gives in real-time the simulated attitude and velocity of the spacecraft orbiting the entity
 
 #### Inspirational works:
+* [ArtSat1](http://www.creativeapplications.net/openframeworks/artsat1-invader-satellites-in-orbit-for-artistic-exploration/)
 * [Mirror Moon EP by SantaRagione](http://www.mirrormoongame.com/)
 * [A JS RPG game about coding: CodeCombat](https://codecombat.com/)
 * [Angry Birds Space](https://www.youtube.com/watch?v=WKgGphfZXqA)
